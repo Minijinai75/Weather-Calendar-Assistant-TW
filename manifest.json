@@ -1,0 +1,12 @@
+{
+    "display_name": "Weather-Calendar-Assistant-TW",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "咕咕 / Minijinai75 (TW Fork)",
+    "version": "1.4.1-TW",
+    "homePage": "https://github.com/Minijinai75/Weather-Calendar-Assistant-TW",
+    "auto_update": false
+}
